@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoVault Admin</title>
+    <meta http-equiv="refresh" content="0; url=../index.html#admin" />
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #08080f;
+        color: #ffffff;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background: #08080f;
+      }
+
+      main {
+        width: min(420px, calc(100vw - 32px));
+        padding: 28px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        background: #141422;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: 24px;
+      }
+
+      p {
+        margin: 0 0 20px;
+        color: #8b8b9e;
+        line-height: 1.5;
+      }
+
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #7b61ff, #00d4aa);
+        color: #ffffff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+    </style>
+    <script>
+      const target = new URL("../index.html#admin", window.location.href);
+      window.location.replace(target.href);
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Opening Admin</h1>
+      <p>The admin panel now runs inside the main CryptoVault app, including the Approvals page.</p>
+      <a href="../index.html#admin">Open Admin Panel</a>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+/* style.css */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    background:#f5f7fa;
+}
+
+.left-panel{
+    width:55%;
+
+    background:url("image.png") center center;
+    background-size:contain;
+    background-repeat:no-repeat;
+    background-color:#003b71;
+}
+
+.right-panel{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.login-card{
+    width:100%;
+    max-width:480px;
+    background:white;
+    border-radius:16px;
+    padding:50px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.bank-name{
+    color:#003b71;
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+h2{
+    font-size:42px;
+    margin-bottom:12px;
+    color:#222;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:35px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:1px solid #d9dfe6;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.login-btn{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:8px;
+    background:#003b71;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+}

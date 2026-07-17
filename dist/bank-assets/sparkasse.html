@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Banking Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    background:#f5f5f5;
+}
+
+.left-panel{
+    width:40%;
+    background:#e3000f;
+    color:white;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.logo{
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:50px;
+}
+
+.logo span{
+    display:inline-block;
+    width:32px;
+    height:32px;
+    background:white;
+    border-radius:8px;
+    margin-right:12px;
+    vertical-align:middle;
+}
+
+.left-panel h1{
+    font-size:56px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.left-panel p{
+    font-size:20px;
+    max-width:500px;
+    line-height:1.5;
+}
+
+.right-panel{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.login-card{
+    width:100%;
+    max-width:500px;
+    background:white;
+    border-radius:14px;
+    padding:50px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+.login-card h2{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:35px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border:1px solid #d7d7d7;
+    border-radius:8px;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#e3000f;
+}
+
+.checkbox{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:20px 0;
+}
+
+.checkbox input{
+    width:auto;
+}
+
+.login-btn{
+    width:100%;
+    border:none;
+    background:#e3000f;
+    color:white;
+    padding:16px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.login-btn:hover{
+    opacity:.9;
+}
+
+.divider{
+    text-align:center;
+    margin:25px 0;
+    color:#777;
+}
+
+.secondary-btn{
+    width:100%;
+    padding:16px;
+    border:2px solid #e3000f;
+    background:white;
+    color:#e3000f;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.forgot{
+    display:block;
+    text-align:center;
+    margin-top:25px;
+    color:#e3000f;
+    text-decoration:none;
+    font-weight:600;
+}
+
+footer{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    background:white;
+    border-top:1px solid #eee;
+    padding:18px;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    font-size:14px;
+}
+
+footer a{
+    color:#555;
+    text-decoration:none;
+}
+
+@media(max-width:900px){
+    body{
+        flex-direction:column;
+    }
+
+    .left-panel{
+        width:100%;
+        min-height:250px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="left-panel">
+    <div class="logo">
+        <span></span> DemoBank
+    </div>
+
+    <h1>Mehr als Banking.</h1>
+
+    <p>
+        Dies ist eine Demo-Anmeldeseite zu Designzwecken.
+        Keine echte Bank und keine funktionierende Anmeldung.
+    </p>
+</div>
+
+<div class="right-panel">
+    <div class="login-card">
+        <h2>Anmelden</h2>
+        <p class="subtitle">
+            Melden Sie sich mit Ihren Zugangsdaten an.
+        </p>
+
+        <form>
+            <div class="form-group">
+                <label>Login-ID</label>
+                <input type="text" placeholder="Max Mustermann">
+            </div>
+
+            <div class="form-group">
+                <label>PIN</label>
+                <input type="password" placeholder="••••••••">
+            </div>
+
+            <div class="checkbox">
+                <input type="checkbox">
+                <label style="margin:0;">Login-ID speichern</label>
+            </div>
+
+            <button class="login-btn" type="button">
+                Anmelden
+            </button>
+
+            <div class="divider">oder</div>
+
+            <button class="secondary-btn" type="button">
+                Mit App anmelden
+            </button>
+
+            <a href="#" class="forgot">
+                Zugangsdaten vergessen?
+            </a>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <a href="#">Kontakt</a>
+    <a href="#">Sicherheit</a>
+    <a href="#">Impressum</a>
+    <a href="#">Datenschutz</a>
+</footer>
+
+</body>
+</html>
