@@ -1,0 +1,51 @@
+{
+  "articles": [
+    {
+      "id": "article_kryptohelp_ezb_bka_2026_06_19",
+      "slug": "kryptohelp-online-betrug-verbraucherschutz",
+      "title": "KryptoHelp.de: Schutz, Aufklärung und klare Schritte gegen Online-Betrug",
+      "excerpt": "Online-Betrug trifft viele Menschen unerwartet. KryptoHelp.de bündelt Orientierung, Aufklärung und strukturierte nächste Schritte für Betroffene.",
+      "category": "Verbraucherschutz",
+      "author": "KryptoHelp Redaktion",
+      "date": "2026-06-19",
+      "image": "/news-assets/kryptohelp-ezb.png",
+      "imageAlt": "KryptoHelp.de Artikelgrafik zu Online-Betrug, Verbraucherschutz und Aufklärung",
+      "published": true,
+      "updatedAt": "2026-06-19T08:30:00.000Z",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Online-Betrug ist für Betroffene oft mehr als ein finanzieller Schaden. Viele Menschen stehen nach einem Vorfall unter Druck, wissen nicht, welche Unterlagen wichtig sind, und verlieren wertvolle Zeit mit unklaren Informationen."
+        },
+        {
+          "type": "paragraph",
+          "text": "KryptoHelp.de setzt deshalb auf einen einfachen Grundsatz: erst sichern, dann ordnen, dann gezielt handeln. Wer Transaktionen, Chatverläufe, Zahlungsbelege und Kontaktdaten sauber sammelt, kann den nächsten Schritt deutlich besser vorbereiten."
+        },
+        {
+          "type": "heading",
+          "text": "Schützen, aufklären, handeln"
+        },
+        {
+          "type": "paragraph",
+          "text": "Der wichtigste Schritt nach einem Verdacht ist Ruhe. Keine weiteren Zahlungen, keine neuen Wallet-Freigaben und keine Weitergabe zusätzlicher Zugangsdaten. Danach sollten alle verfügbaren Beweise exportiert oder als Screenshots gesichert werden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aufklärung ist dabei genauso wichtig wie technische Hilfe. Betrugsmaschen wirken häufig professionell, nutzen bekannte Logos, falsche Ansprechpartner oder vermeintliche Behördenkontakte. Wer diese Muster kennt, kann Warnzeichen früher erkennen."
+        },
+        {
+          "type": "heading",
+          "text": "Warum strukturierte Dokumentation zählt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Eine nachvollziehbare Dokumentation erleichtert Gespräche mit Banken, Plattformen, Rechtsberatung oder Ermittlungsstellen. Dazu gehören Datum und Uhrzeit, Wallet-Adressen, Transaktions-IDs, E-Mail-Adressen, Telefonnummern und die vollständige Kommunikation mit den Tätern."
+        },
+        {
+          "type": "paragraph",
+          "text": "KryptoHelp.de veröffentlicht auf dieser News-Seite künftig kurze Beiträge, Hinweise und Checklisten rund um digitale Sicherheit, Krypto-Betrug und Verbraucherschutz."
+        }
+      ]
+    }
+  ]
+}
