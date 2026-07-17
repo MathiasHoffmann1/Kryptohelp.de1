@@ -1,0 +1,4 @@
+[2m14:34:51[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mRemote database save failed. Changes are cached locally only. SyntaxError: Unexpected token '<', "<?php
+decl"... is not valid JSON
+[2m14:36:23[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mRemote database save failed. Changes are cached locally only. SyntaxError: Unexpected token '<', "<?php
+decl"... is not valid JSON

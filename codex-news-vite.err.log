@@ -1,0 +1,10 @@
+[2m08:56:35[22m [31m[1m[vite][22m[39m [31mInternal server error: EBUSY: resource busy or locked, open 'C:\Users\User\Desktop\Site new\crypto-wallet\src\index.css'[39m
+      at async open (node:internal/fs/promises:640:25)
+      at async Object.readFile (node:internal/fs/promises:1287:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/Site%20new/crypto-wallet/node_modules/vite/dist/node/chunks/node.js:24469:12)
+[2m08:56:35[22m [31m[1m[vite][22m[39m [31mInternal server error: EBUSY: resource busy or locked, open 'C:\Users\User\Desktop\Site new\crypto-wallet\src\index.css'[39m
+      at async open (node:internal/fs/promises:640:25)
+      at async Object.readFile (node:internal/fs/promises:1287:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/Site%20new/crypto-wallet/node_modules/vite/dist/node/chunks/node.js:24469:12)
+[2m08:56:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m08:56:35[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/index.css. This could be due to syntax errors or importing non-existent modules. (see errors above)
